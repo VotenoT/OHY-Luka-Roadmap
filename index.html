@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="Acompanhamento educacional experimental da OHY Luka."><title>OHY Luka — Learning Roadmap</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="top"><div class="brand"><div class="mark"><i></i><i></i><i></i></div><div><strong>OHY<span> LUKA</span></strong><small>OHAYŌU ENTERPRISE</small></div></div><nav aria-label="Navegação"><button class="nav active" data-page="roadmap">Roadmap</button><button class="nav" data-page="history">Histórico</button><button class="nav" data-page="checkpoints">Checkpoints</button></nav><button id="dataButton" class="outline">Dados JSON</button></header>
+<main>
+<section class="hero"><div class="hero-text"><span class="eyebrow"><span class="live"></span> PESQUISA NEURAL · ANT-V4 / SCT-V1</span><h1>Learning <em>Roadmap.</em></h1><p>Evolução educacional da Luka, acompanhada por habilidade e evidência experimental.</p><div class="meta">Última base: <time id="date"></time> <span>•</span> <span id="sourceMode">Dados publicados</span></div></div><div class="orb" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div><div class="core"><span>OHY</span><b>LUKA</b></div></div></section>
+<div class="notice"><span class="notice-icon">i</span><div><strong>Resultados experimentais, não domínio de uma matéria.</strong><p>As avaliações pertencem a checkpoints distintos. As porcentagens são acertos em baterias específicas; não existe uma nota geral consolidada.</p></div></div>
+<section class="stats" id="stats" aria-label="Resumo"></section>
+<div id="roadmap" class="page">
+<div class="section-head"><div><h2>Matérias</h2><p>Expanda uma matéria para explorar habilidades, evidências e próximos conteúdos.</p></div><button id="expand" class="outline">Expandir tudo</button></div>
+<div class="filters"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar matéria ou habilidade" aria-label="Buscar matéria ou habilidade"></label><select id="filter" aria-label="Filtrar estado"><option value="">Todos os estados</option><option>em treinamento</option><option>em validação</option><option>validado no especialista</option><option>consolidado</option><option>regressão</option><option>não avaliado</option></select></div>
+<div id="subjects" class="subjects"></div>
+<div class="section-head cross-head"><div><h2>Habilidades transversais</h2><p>Resultados que abrangem mais de uma matéria.</p></div></div>
+<div id="cross" class="cross"></div>
+</div>
+<section id="history" class="page" hidden><div class="section-head"><div><h2>Histórico experimental</h2><p>23 de dezembro de 2026 · evolução, limitações e regressões</p></div></div><div id="timeline" class="timeline"></div></section>
+<section id="checkpoints" class="page" hidden><div class="section-head"><div><h2>Checkpoints</h2><p>Linhas experimentais preservadas e referência de resultados.</p></div></div><div id="checkpointList" class="checkpoint-list"></div></section>
+<p id="error" role="alert" hidden></p>
+<footer><span>OHAYŌU ENTERPRISE / OHY LUKA</span><span>Base experimental · sem pesos, credenciais ou links privados</span></footer>
+</main>
+<dialog id="dataDialog"><div class="dialog-head"><div><h2>Dados do roadmap</h2><p>Importe ou exporte o JSON de métricas.</p></div><button id="closeDialog" class="outline" aria-label="Fechar">×</button></div><p>Importações são locais neste navegador. Para atualizar o site no GitHub Pages, substitua o arquivo <code>roadmap.json</code> e publique a nova versão.</p><label class="upload">Selecionar arquivo JSON<input id="file" type="file" accept=".json,application/json"></label><div class="dialog-actions"><button id="download" class="primary">Exportar JSON</button><button id="reset" class="outline">Restaurar dados publicados</button></div><p class="message" id="message" role="status"></p></dialog>
+<script src="./app.js" defer></script></body></html>
