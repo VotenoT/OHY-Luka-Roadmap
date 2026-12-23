@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 15h10, Brasília) · 14.232 atualizações e 2.989.976 alvos positivos acumulados nesta campanha; IQF não mensurado.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 20h06, Brasília) · 14.709 atualizações e 3.033.341 alvos positivos acumulados nesta campanha; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -199,6 +199,34 @@
             "total": 32
           },
           "note": "Resultado agregado de cálculos e problemas contextualizados na confirmação; não há métrica separada para problemas."
+        },
+        {
+          "name": "SGT-V1 · Cálculo simbólico (resposta livre)",
+          "state": "em treinamento",
+          "checkpoint": "Matemática compacta e contraste (20h06)",
+          "result": {
+            "correct": 3,
+            "total": 96
+          },
+          "previous": {
+            "correct": 0,
+            "total": 96
+          },
+          "note": "Todos os 96 resultados simbólicos emitidos foram 1. Acertos coincidentes; nenhum par de operações correto. Não é domínio de cálculo."
+        },
+        {
+          "name": "SGT-V1 · Problemas contextualizados",
+          "state": "regressão",
+          "checkpoint": "Matemática compacta contextual (20h03)",
+          "result": {
+            "correct": 6,
+            "total": 192
+          },
+          "previous": {
+            "correct": 0,
+            "total": 192
+          },
+          "note": "Todas as respostas foram 1; contraste posterior 1/192. Nenhum par completo, nenhum operando reservado correto. Sem promoção."
         }
       ]
     },
@@ -446,9 +474,93 @@
         "total": 24
       },
       "note": "Comparação de log-probabilidades de duas respostas candidatas; sem contexto 12/24. Referência menor 11/24 com contexto. Apenas um par completo no maior, nenhuma geração livre correta. Métrica de diagnóstico, não IQF nem acerto de resposta livre."
+    },
+    {
+      "name": "SGT-V1 · Transferência de papéis",
+      "state": "em validação",
+      "checkpoint": "BPE canônico (19h48)",
+      "result": {
+        "correct": 9,
+        "total": 96
+      },
+      "control": {
+        "correct": 6,
+        "total": 96
+      },
+      "note": "Referência 0/96. O canônico acertou 44/288 no conjunto lexical completo, mas 0/96 com léxico reservado; retenção regrediu."
+    },
+    {
+      "name": "SGT-V1 · Léxico reservado",
+      "state": "em treinamento",
+      "checkpoint": "BPE canônico × variável (19h48)",
+      "result": {
+        "correct": 0,
+        "total": 96
+      },
+      "control": {
+        "correct": 0,
+        "total": 96
+      },
+      "note": "Palavras ausentes do piloto, não necessariamente inéditas em todo o histórico. Nenhum par completo."
+    },
+    {
+      "name": "SGT-V1 · Composição com premissas corretas",
+      "state": "em validação",
+      "checkpoint": "Intercalado (19h57)",
+      "result": {
+        "correct": 2,
+        "total": 48
+      },
+      "control": {
+        "correct": 0,
+        "total": 48
+      },
+      "note": "Sonda de desenvolvimento após congelamento, vocabulário conhecido; 35/144 questões versus 34/144 ordenado. 0/144 com vocabulário e forma reservados em ambos. Não comprova generalização."
     }
   ],
   "history": [
+    {
+      "time": "20:06",
+      "title": "Contraste matemático de resposta inteira",
+      "checkpoint": "SGT-V1 · Matemática compacta contrastiva",
+      "detail": "63 atualizações, 4.885 alvos positivos + 3.306 negativos auxiliares. 3/96 simbólicas e 1/192 contextual, 0 pares completos; toda saída numérica foi 1. Retenção 107/336 contra 106/336 controle e 115/336 pai. Rejeitado, sem ganho de cálculo.",
+      "type": "regressão"
+    },
+    {
+      "time": "20:03",
+      "title": "Matemática com último bloco treinável",
+      "checkpoint": "SGT-V1 · Matemática compacta",
+      "detail": "126 atualizações e 9.770 alvos. Dois braços com 1.081.152 parâmetros treináveis. Simbólico 3/96 e 3/192 contextual; contextual 3/96 e 6/192. Toda saída numérica foi 1, zero pares completos; retenção 106/336 e 81/336. Deltas compactos testados, sem promoção.",
+      "type": "limitação"
+    },
+    {
+      "time": "19:58",
+      "title": "Referência de cálculo",
+      "checkpoint": "10,35M · SGT-V1",
+      "detail": "0/192 questões contextualizadas e 0/96 contas simbólicas; nenhuma saída numérica. A identificação de operações de outro especialista não demonstra cálculo.",
+      "type": "limitação"
+    },
+    {
+      "time": "19:57",
+      "title": "Composição com vocabulário conhecido",
+      "checkpoint": "SGT-V1 · Intercalado × pré-requisitos",
+      "detail": "Sonda pós-congelamento de novas combinações conhecidas: 35/144 intercalado contra 34/144 ordenado e 0/144 pai. Intercalado: 2/48 situações com ambas premissas e conclusão corretas; ordenado 0/48. Evidência limitada, especialistas preservados, sem promoção.",
+      "type": "ganho"
+    },
+    {
+      "time": "19:56",
+      "title": "Composição com vocabulário e forma reservados",
+      "checkpoint": "SGT-V1 · Intercalado × pré-requisitos",
+      "detail": "96 atualizações, 8.576 alvos. Ambos 0/144 e todas as respostas pertenciam ao inventário de treino. Retenção 107/336 e 111/336 contra 115/336 pai; EOS 144/144. Não generalizou.",
+      "type": "regressão"
+    },
+    {
+      "time": "19:48",
+      "title": "Transferência lexical e BPE",
+      "checkpoint": "SGT-V1 · Canônico × segmentação variável",
+      "detail": "192 atualizações, 20.134 alvos. Canônico 44/288, 4/144 pares; variável 37/288, 2/144 pares; pai 0/288. Transferência de papel 9/96 e 6/96, palavras reservadas 0/96 ambos. Retenção 104/336 e 112/336 contra 115/336. Dois especialistas preservados.",
+      "type": "ganho"
+    },
     {
       "time": "15:10",
       "title": "Compatibilidade do SGT com executor",
@@ -768,6 +880,21 @@
       "name": "SCT-V1 · Expansão congelada (12h56)",
       "status": "experimental preservado",
       "detail": "Proteção exata dos parâmetros originais; recombinação 14/48, retenção 114/336. Sem promoção."
+    },
+    {
+      "name": "SGT-V1 · BPE canônico e variável (19h48)",
+      "status": "especialistas experimentais preservados",
+      "detail": "44/288 e 37/288; transferência lexical reservada 0/96. Retenção regrediu."
+    },
+    {
+      "name": "SGT-V1 · Currículos de composição (19h57)",
+      "status": "especialistas experimentais preservados",
+      "detail": "35/144 e 34/144 com vocabulário conhecido; ambos 0/144 com léxico e forma reservados. Sem promoção."
+    },
+    {
+      "name": "SGT-V1 · Matemática compacta/contraste (20h06)",
+      "status": "não integrado",
+      "detail": "Respostas numéricas constantes, nenhum par aritmético; evidências preservadas e pesos não promovidos."
     }
   ]
 }
