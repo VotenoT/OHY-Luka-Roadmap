@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-23",
+  "source": "Relatos experimentais ANT-V4 e OHY Technology — 23/12/2026",
+  "subjects": [
+    {
+      "id": "portugues",
+      "name": "Língua Portuguesa",
+      "color": "#a78bfa",
+      "icon": "Aa",
+      "skills": [
+        {
+          "name": "Conversação",
+          "state": "regressão",
+          "checkpoint": "SwiGLU / reconstrução de nomes",
+          "result": {
+            "correct": 23,
+            "total": 40
+          },
+          "previous": {
+            "correct": 29,
+            "total": 40
+          },
+          "note": "Avaliação após reconstrução de nomes. Não representa o candidato de definições."
+        },
+        {
+          "name": "Leitura e interpretação",
+          "state": "em treinamento",
+          "checkpoint": "ANT-V4 · leitura supervisionada",
+          "result": {
+            "correct": 0,
+            "total": 16
+          },
+          "note": "Perguntas inéditas de leitura; os braços foram interrompidos."
+        },
+        {
+          "name": "Definições em novas formulações",
+          "state": "em validação",
+          "checkpoint": "Candidato de diversidade de formulações (10h27)",
+          "result": {
+            "correct": 27,
+            "total": 40
+          },
+          "previous": {
+            "correct": 13,
+            "total": 40
+          },
+          "control": {
+            "correct": 17,
+            "total": 40
+          },
+          "note": "Nove conceitos explicados. Não demonstra generalização a conceitos desconhecidos; houve perda de seis dos oito acertos em agradecimentos."
+        },
+        {
+          "name": "Agradecimentos",
+          "state": "regressão",
+          "checkpoint": "Candidato de diversidade de formulações (10h27)",
+          "result": {
+            "correct": 2,
+            "total": 8
+          },
+          "previous": {
+            "correct": 8,
+            "total": 8
+          },
+          "note": "Retenção nesta habilidade após treino de definições."
+        },
+        {
+          "name": "Coesão, síntese e argumentação",
+          "state": "não avaliado",
+          "checkpoint": null,
+          "result": null,
+          "note": "Currículo proposto; sem avaliação quantitativa reportada."
+        }
+      ]
+    },
+    {
+      "id": "matematica",
+      "name": "Matemática",
+      "color": "#55c8fa",
+      "icon": "∑",
+      "skills": [
+        {
+          "name": "Identificação de soma e subtração",
+          "state": "validado no especialista",
+          "checkpoint": "Fresh160",
+          "result": {
+            "correct": 16,
+            "total": 16
+          },
+          "note": "Confirmação independente: 16/16; desenvolvimento: 20/20. Especialista preservado, não promovido."
+        },
+        {
+          "name": "Representação de algarismos e operações",
+          "state": "validado no especialista",
+          "checkpoint": "Class-Balanced@128",
+          "result": {
+            "correct": 35,
+            "total": 35
+          },
+          "control": {
+            "correct": 32,
+            "total": 35
+          },
+          "note": "Confirmação: 19/19 em representação numérica e 16/16 em operações. Não equivale a calcular."
+        },
+        {
+          "name": "Reta numérica · reformulações",
+          "state": "em treinamento",
+          "checkpoint": "Contraste de intenção",
+          "result": {
+            "correct": 4,
+            "total": 16
+          },
+          "note": "Números conhecidos com novas formulações; 0/4 em números inéditos na tarefa."
+        },
+        {
+          "name": "Cálculo simbólico",
+          "state": "em treinamento",
+          "checkpoint": "Ablação de tokenização / NRC-V1",
+          "result": {
+            "correct": 1,
+            "total": 100
+          },
+          "note": "Confirmação de ambos os braços; sem ganho do mecanismo NRC e sem acertos de dois ou três dígitos."
+        },
+        {
+          "name": "Cálculos e problemas contextualizados (agregado)",
+          "state": "em treinamento",
+          "checkpoint": "Fresh160",
+          "result": {
+            "correct": 0,
+            "total": 32
+          },
+          "note": "Resultado agregado de cálculos e problemas contextualizados na confirmação; não há métrica separada para problemas."
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "name": "Ciências",
+      "color": "#51d8ae",
+      "icon": "✳",
+      "skills": [
+        {
+          "name": "Conceitos científicos fundamentais",
+          "state": "em validação",
+          "checkpoint": "Candidato de conceitos fundamentais (10h11)",
+          "result": null,
+          "note": "Fotossíntese reconhecida e evaporação definida por candidatos experimentais. Não foi reportada taxa exclusiva de Ciências."
+        },
+        {
+          "name": "Propriedades da matéria e relações causais",
+          "state": "não avaliado",
+          "checkpoint": null,
+          "result": null,
+          "note": "Próximos conteúdos propostos, sem teste reportado."
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "name": "História",
+      "color": "#f5b86c",
+      "icon": "H",
+      "skills": [
+        {
+          "name": "Fatos, cronologia e causalidade",
+          "state": "não avaliado",
+          "checkpoint": null,
+          "result": null,
+          "note": "Currículo futuro proposto."
+        }
+      ]
+    },
+    {
+      "id": "geografia",
+      "name": "Geografia",
+      "color": "#7dd3fc",
+      "icon": "G",
+      "skills": [
+        {
+          "name": "Espaço, ambiente e relações geográficas",
+          "state": "não avaliado",
+          "checkpoint": null,
+          "result": null,
+          "note": "Currículo futuro proposto."
+        }
+      ]
+    },
+    {
+      "id": "ingles",
+      "name": "Inglês",
+      "color": "#f3a4ce",
+      "icon": "En",
+      "skills": [
+        {
+          "name": "Vocabulário e compreensão básica",
+          "state": "não avaliado",
+          "checkpoint": null,
+          "result": null,
+          "note": "Currículo futuro proposto."
+        }
+      ]
+    }
+  ],
+  "crossSkills": [
+    {
+      "name": "Reconhecimento de conceitos",
+      "state": "em validação",
+      "checkpoint": "Candidato de conceitos fundamentais (10h11)",
+      "result": {
+        "correct": 8,
+        "total": 72
+      },
+      "previous": {
+        "correct": 0,
+        "total": 72
+      },
+      "note": "Cinco conceitos reconhecidos em confirmação multidisciplinar."
+    },
+    {
+      "name": "Retenção multidisciplinar",
+      "state": "em validação",
+      "checkpoint": "Candidato de definições (10h22)",
+      "result": {
+        "correct": 69,
+        "total": 232
+      },
+      "previous": {
+        "correct": 68,
+        "total": 232
+      },
+      "note": "Não pertence ao checkpoint de 10h27."
+    },
+    {
+      "name": "Relações factuais · Sim/Não",
+      "state": "em treinamento",
+      "checkpoint": "Verificação binária",
+      "result": {
+        "correct": 62,
+        "total": 120
+      },
+      "note": "Próximo do acaso; somente 7/60 pares invertidos completos."
+    },
+    {
+      "name": "Generalização de nomes inéditos",
+      "state": "em treinamento",
+      "checkpoint": "Reconstrução de nomes",
+      "result": {
+        "correct": 0,
+        "total": 20
+      },
+      "note": "Sem generalização observada."
+    }
+  ],
+  "history": [
+    {
+      "time": "10:27",
+      "title": "Diversidade de formulações",
+      "checkpoint": "Candidato de diversidade de formulações",
+      "detail": "27/40 em definições contra 17/40 do controle; regressão em agradecimentos (8 → 2/8).",
+      "type": "regressão"
+    },
+    {
+      "time": "10:22",
+      "title": "Primeiras definições completas",
+      "checkpoint": "Candidato de definições",
+      "detail": "16/20 no desenvolvimento; 3/20 na confirmação com novas formulações. Retenção 69/232.",
+      "type": "ganho"
+    },
+    {
+      "time": "10:11",
+      "title": "Reconhecimento de conceitos",
+      "checkpoint": "Candidato de conceitos fundamentais",
+      "detail": "8/72 na confirmação, antes 0/72. Retenção 57/160, antes 53/160.",
+      "type": "ganho"
+    },
+    {
+      "time": "10:04",
+      "title": "Verificação binária",
+      "checkpoint": "Verificação binária",
+      "detail": "62/120; apenas 7/60 pares invertidos. Não promovido.",
+      "type": "limitação"
+    },
+    {
+      "time": "09:51",
+      "title": "Expansão linguística",
+      "checkpoint": "Base linguística ampliada",
+      "detail": "Mais de 1 milhão de alvos acumulados na campanha; previsão melhor, compreensão ainda insuficiente.",
+      "type": "ganho"
+    },
+    {
+      "time": "09:08",
+      "title": "SwiGLU × ReLU",
+      "checkpoint": "Ablação FFN",
+      "detail": "Confirmação 45/120 contra 39/120; ambos 29/40 em conversação e sem generalização de nomes inéditos.",
+      "type": "ganho"
+    },
+    {
+      "time": "08:58",
+      "title": "NRC-V1",
+      "checkpoint": "Ablação numérica",
+      "detail": "1/100 na confirmação em ambos os braços. Não integrado.",
+      "type": "limitação"
+    },
+    {
+      "time": "08:49",
+      "title": "Contraste de intenção",
+      "checkpoint": "Contraste de intenção",
+      "detail": "4/16 reformulações; 0/4 números inéditos. 40/40 em algarismos e operações mantidos.",
+      "type": "ganho"
+    },
+    {
+      "time": "08:43",
+      "title": "Cálculo instável",
+      "checkpoint": "Cálculo simbólico",
+      "detail": "Primeiro acerto, seguido de regressão. Especialista anterior preservado.",
+      "type": "regressão"
+    },
+    {
+      "time": "Antes de 08:43",
+      "title": "Algarismos e operações",
+      "checkpoint": "Class-Balanced@128",
+      "detail": "35/35 em confirmação; controle 32/35. Especialista histórico preservado.",
+      "type": "ganho"
+    },
+    {
+      "time": "Antes de 08:43",
+      "title": "Nova linhagem matemática",
+      "checkpoint": "Fresh160",
+      "detail": "20/20 no desenvolvimento e 16/16 na confirmação em identificação de operações; 0/32 em cálculos e problemas.",
+      "type": "ganho"
+    },
+    {
+      "time": "08:02",
+      "title": "Leitura supervisionada",
+      "checkpoint": "ANT-V4 · leitura supervisionada",
+      "detail": "0/16 perguntas inéditas e 0/8 no diagnóstico de treino. Interrompido.",
+      "type": "limitação"
+    }
+  ],
+  "checkpoints": [
+    {
+      "name": "Fresh160",
+      "status": "especialista preservado",
+      "detail": "160 atualizações desde inicialização aleatória; identificação de operações confirmada."
+    },
+    {
+      "name": "Class-Balanced@128",
+      "status": "especialista preservado",
+      "detail": "Confirmação 35/35, com equilíbrio entre classes de respostas."
+    },
+    {
+      "name": "Candidato de diversidade de formulações (10h27)",
+      "status": "experimental preservado",
+      "detail": "27/40 em definições; regressão de agradecimentos. Não promovido."
+    },
+    {
+      "name": "Candidato de definições (10h22)",
+      "status": "experimental preservado",
+      "detail": "3/20 em confirmação e retenção 69/232."
+    },
+    {
+      "name": "SwiGLU",
+      "status": "experimental preservado",
+      "detail": "45/120 na confirmação; não comprova superioridade geral."
+    },
+    {
+      "name": "Ablação NRC-V1",
+      "status": "não integrado",
+      "detail": "Empatou com o controle: 1/100 na confirmação."
+    }
+  ]
+}
