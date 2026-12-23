@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 13h02, Brasília) · 14.232 atualizações e 2.989.976 alvos positivos acumulados nesta campanha; IQF não mensurado.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 15h10, Brasília) · 14.232 atualizações e 2.989.976 alvos positivos acumulados nesta campanha; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -418,9 +418,86 @@
         "total": 336
       },
       "note": "10,35M parâmetros, 4,95M originais congelados; recombinação 14/48 contra 7/48 no ajuste total e 19/48 na origem. Não houve vantagem global."
+    },
+    {
+      "name": "SGT-V1 · Generalização interdisciplinar inédita",
+      "state": "em treinamento",
+      "checkpoint": "Referências 4,95M × 10,35M (15h05)",
+      "result": {
+        "correct": 0,
+        "total": 24
+      },
+      "control": {
+        "correct": 0,
+        "total": 24
+      },
+      "note": "Amostra DEV: 8 itens lexicais, 8 de cálculo e 8 semânticos. Ambos 0/24 e 0/12 pares completos. EOS 23/24 no menor, 24/24 no maior; não é a bateria cega, nem contradiz os resultados anteriores dos especialistas."
+    },
+    {
+      "name": "SGT-V1 · Preferência contextual",
+      "state": "em treinamento",
+      "checkpoint": "10,35M · diagnóstico (15h07)",
+      "result": {
+        "correct": 13,
+        "total": 24
+      },
+      "control": {
+        "correct": 12,
+        "total": 24
+      },
+      "note": "Comparação de log-probabilidades de duas respostas candidatas; sem contexto 12/24. Referência menor 11/24 com contexto. Apenas um par completo no maior, nenhuma geração livre correta. Métrica de diagnóstico, não IQF nem acerto de resposta livre."
     }
   ],
   "history": [
+    {
+      "time": "15:10",
+      "title": "Compatibilidade do SGT com executor",
+      "checkpoint": "SGT-V1 · Preparação",
+      "detail": "224 lotes de sete braços empacotados no CPython 3.11.18/PyTorch 2.7.1 CPU, sem carregar modelos. Alinhamento, máscaras causais e isolamento entre documentos verificados. Zero atualizações; nenhuma evolução cognitiva atribuída.",
+      "type": "limitação"
+    },
+    {
+      "time": "15:08",
+      "title": "Composição em dois saltos",
+      "checkpoint": "SGT-V1 · Currículo",
+      "detail": "144 exemplos de treino, 144 de desenvolvimento, 24 questões causais abertas; mede composição condicional ao acerto das duas premissas. 65/65 testes offline acumulados. Sem treino.",
+      "type": "limitação"
+    },
+    {
+      "time": "15:07",
+      "title": "Diagnóstico da preferência contextual",
+      "checkpoint": "SGT-V1 · Sonda",
+      "detail": "192 passagens read-only. Modelo de 10,35M: preferência correta 13/24 com contexto contra 12/24 sem; 4,95M: 11/24 contra 12/24. Um par completo no maior; 0/24 em geração livre anterior. Nenhuma atualização neural.",
+      "type": "limitação"
+    },
+    {
+      "time": "15:05",
+      "title": "Sonda de generalização nas referências",
+      "checkpoint": "SGT-V1 · 4,95M × 10,35M",
+      "detail": "320 passagens de geração livre. Ambos 0/24 em perguntas DEV de transferência lexical, aritmética e mudanças de estado. EOS natural 23/24 e 24/24, respectivamente; hashes dos pesos intactos. Sem promoção.",
+      "type": "limitação"
+    },
+    {
+      "time": "15:02",
+      "title": "Abstração semântica e relações causais",
+      "checkpoint": "SGT-V1 · Currículo",
+      "detail": "256 exemplos autorais de treino e 384 DEV, inversões com as mesmas palavras e diferentes respostas. 54/54 testes de preparação acumulados; nenhum PDF não autorizado, nem aprendizado atribuído.",
+      "type": "limitação"
+    },
+    {
+      "time": "15:00",
+      "title": "Aplicação matemática e integração PDF",
+      "checkpoint": "SGT-V1 · PLE",
+      "detail": "244 exercícios de treino, 192 DEV, separação por pares de operandos e formas; verificação de procedência e direitos no conector PLE com documentos sintéticos. 45/45 testes offline acumulados. Sem treino.",
+      "type": "limitação"
+    },
+    {
+      "time": "14:57",
+      "title": "Transferência lexical e segmentação",
+      "checkpoint": "SGT-V1 · Preparação",
+      "detail": "384 exemplos de treino, 288 DEV, seis células fatoriais. BPE2048 preservado; 2.576 alvos canônicos idênticos nos braços da ablação. 18/18 testes de preparação; sem treino.",
+      "type": "limitação"
+    },
     {
       "time": "13:02",
       "title": "Próximas hipóteses de transferência lexical",
