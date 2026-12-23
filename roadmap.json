@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4 e OHY Technology — 23/12/2026",
+  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 11h09)",
   "subjects": [
     {
       "id": "portugues",
@@ -71,6 +71,58 @@
           "checkpoint": null,
           "result": null,
           "note": "Currículo proposto; sem avaliação quantitativa reportada."
+        },
+        {
+          "name": "Classificação de textos por finalidade · ensino estruturado",
+          "state": "em validação",
+          "checkpoint": "SCT-V1 · Literatura (10h49)",
+          "result": {
+            "correct": 11,
+            "total": 16
+          },
+          "previous": {
+            "correct": 0,
+            "total": 16
+          },
+          "control": {
+            "correct": 7,
+            "total": 16
+          },
+          "note": "Confirmação com 16 textos autorais inéditos. Ensino estruturado e convencional: 24.912 alvos por braço; retenção total de 126/312 no estruturado. Nenhuma justificativa correta."
+        },
+        {
+          "name": "Classificação de textos por finalidade · especialista",
+          "state": "em validação",
+          "checkpoint": "SCT-V1 · Propósito (10h56)",
+          "result": {
+            "correct": 14,
+            "total": 16
+          },
+          "note": "Nova avaliação textual em candidato distinto; especialista preservado, não promovido. Justificativas corretas: 1/16; houve regressão educacional de 28/40 para 22/40."
+        },
+        {
+          "name": "Justificativa de classificação textual",
+          "state": "em treinamento",
+          "checkpoint": "SCT-V1 · Propósito (10h56)",
+          "result": {
+            "correct": 1,
+            "total": 16
+          },
+          "note": "Primeiro indício de justificativa correta em texto inédito. Diagnóstico posterior: 97% dos tokens de classificação e 60% dos tokens da justificativa, com início correto fornecido; não equivale à geração livre."
+        },
+        {
+          "name": "Causa e consequência em frases curtas",
+          "state": "em treinamento",
+          "checkpoint": "SCT-V1 · piloto causal (11h09)",
+          "result": {
+            "correct": 0,
+            "total": 40
+          },
+          "control": {
+            "correct": 0,
+            "total": 40
+          },
+          "note": "Nenhum dos dois candidatos acertou os exemplos completos. Próximo teste: separar identificação da relação causal da recuperação das palavras. Pesos anteriores preservados."
         }
       ]
     },
@@ -252,9 +304,51 @@
         "total": 20
       },
       "note": "Sem generalização observada."
+    },
+    {
+      "name": "Retenção educacional após justificativas",
+      "state": "regressão",
+      "checkpoint": "SCT-V1 · Propósito (10h56)",
+      "result": {
+        "correct": 22,
+        "total": 40
+      },
+      "previous": {
+        "correct": 28,
+        "total": 40
+      },
+      "note": "Queda de 15 pontos percentuais na avaliação educacional anterior; candidato não promovido."
     }
   ],
   "history": [
+    {
+      "time": "11:09",
+      "title": "Piloto de causa e consequência",
+      "checkpoint": "SCT-V1 · piloto causal",
+      "detail": "0/40 exemplos completos em ambos os candidatos. Forma da resposta aprendida sem associação correta ao acontecimento. Pesos anteriores intactos.",
+      "type": "limitação"
+    },
+    {
+      "time": "10:59",
+      "title": "Diagnóstico da geração de justificativas",
+      "checkpoint": "SCT-V1 · Diagnóstico",
+      "detail": "180 passagens de análise; 97% dos tokens de classificação, 60% dos tokens de justificativa com início correto. Nenhum peso alterado.",
+      "type": "limitação"
+    },
+    {
+      "time": "10:56",
+      "title": "Primeira justificativa neural correta",
+      "checkpoint": "SCT-V1 · Propósito",
+      "detail": "14/16 classificações inéditas, 1/16 justificativas corretas. Retenção educacional: 28/40 → 22/40; especialista preservado e não promovido.",
+      "type": "regressão"
+    },
+    {
+      "time": "10:49",
+      "title": "Primeira avaliação curricular",
+      "checkpoint": "SCT-V1 · Literatura",
+      "detail": "8 aulas (136 páginas) classificadas por pré-requisitos. Confirmação: 0/16 antes, convencional 7/16, estruturado 11/16; 24.912 alvos por braço. Retenção 126/312; nenhuma justificativa correta.",
+      "type": "ganho"
+    },
     {
       "time": "10:27",
       "title": "Diversidade de formulações",
@@ -370,6 +464,21 @@
       "name": "Ablação NRC-V1",
       "status": "não integrado",
       "detail": "Empatou com o controle: 1/100 na confirmação."
+    },
+    {
+      "name": "SCT-V1 · Literatura (10h49)",
+      "status": "experimental",
+      "detail": "11/16 classificações inéditas contra 7/16 do controle convencional com orçamento igual. Sem justificativas corretas."
+    },
+    {
+      "name": "SCT-V1 · Propósito (10h56)",
+      "status": "experimental preservado",
+      "detail": "14/16 classificações e 1/16 justificativas; regressão educacional de 28/40 para 22/40. Não substituiu a base anterior."
+    },
+    {
+      "name": "SCT-V1 · piloto causal (11h09)",
+      "status": "não integrado",
+      "detail": "0/40 exemplos completos em ambos os braços. Métodos anteriores preservados."
     }
   ]
 }
