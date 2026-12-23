@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 11h57, Brasília) · 12.312 atualizações e 2.337.286 alvos positivos acumulados nesta campanha; IQF não mensurado.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 13h02, Brasília) · 14.232 atualizações e 2.989.976 alvos positivos acumulados nesta campanha; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -368,9 +368,108 @@
         "total": 336
       },
       "note": "Professor validado em 219/297 itens de treino; +3 acertos contra CE, sem recuperar o pai nem melhorar leitura."
+    },
+    {
+      "name": "Recombinação de fatos com vocabulário conhecido",
+      "state": "em validação",
+      "checkpoint": "SCT-V1 · Ponte lexical (12h34)",
+      "result": {
+        "correct": 19,
+        "total": 48
+      },
+      "previous": {
+        "correct": 13,
+        "total": 48
+      },
+      "control": {
+        "correct": 19,
+        "total": 48
+      },
+      "note": "Melhorou de 13 para 19 em novas combinações conhecidas; ambos os braços atingiram 19/48. Retenção 117/336 na ponte contra 113/336 no controle direto; abaixo da referência 126/336. Não demonstra transferência geral."
+    },
+    {
+      "name": "Transferência para novas palavras",
+      "state": "em treinamento",
+      "checkpoint": "SCT-V1 · Ponte lexical (12h34)",
+      "result": {
+        "correct": 1,
+        "total": 48
+      },
+      "control": {
+        "correct": 1,
+        "total": 48
+      },
+      "note": "Um acerto em cada braço com vocabulário reservado; nenhum par factual completo nesse eixo. Com palavras e estruturas novas, 0/48. O gargalo lexical permanece."
+    },
+    {
+      "name": "Retenção com crescimento de arquitetura",
+      "state": "regressão",
+      "checkpoint": "SCT-V1 · Expansão com proteção seletiva (12h56)",
+      "result": {
+        "correct": 114,
+        "total": 336
+      },
+      "previous": {
+        "correct": 117,
+        "total": 336
+      },
+      "control": {
+        "correct": 115,
+        "total": 336
+      },
+      "note": "10,35M parâmetros, 4,95M originais congelados; recombinação 14/48 contra 7/48 no ajuste total e 19/48 na origem. Não houve vantagem global."
     }
   ],
   "history": [
+    {
+      "time": "13:02",
+      "title": "Próximas hipóteses de transferência lexical",
+      "checkpoint": "SCT-V1 · Pesquisa",
+      "detail": "COGS e BPE-dropout investigados como referências para novas combinações de papéis e robustez à segmentação. Matriz sintética: 8/8 verificações de separação e balanceamento. Nenhuma atualização neural ou ganho cognitivo atribuído.",
+      "type": "limitação"
+    },
+    {
+      "time": "12:56",
+      "title": "Proteção seletiva dos parâmetros originais",
+      "checkpoint": "SCT-V1 · Expansão congelada",
+      "detail": "192 atualizações, 68.788 alvos. 49 tensores originais preservados exatamente. Recombinação 14/48 contra 7/48 no modelo ampliado ajustado integralmente; pai 19/48. Retenção 114/336 contra 115 integral e 117 pai; 2/48 em eixo lexical novo, zero pares completos.",
+      "type": "limitação"
+    },
+    {
+      "time": "12:49",
+      "title": "Comparação de capacidade 4,95M × 10,35M",
+      "checkpoint": "SCT-V1 · Expansão",
+      "detail": "384 atualizações e 137.576 alvos em orçamento igual entre braços. Crescimento de 4 para 9 blocos, logits inicialmente idênticos em 176 posições. Educação: 25/40 no 4,95M e 27/40 no 10,35M (pai 23/40); retenção 116/336 e 115/336 (pai 117). Custo CPU 2,34× no maior; nenhuma superioridade geral.",
+      "type": "limitação"
+    },
+    {
+      "time": "12:34",
+      "title": "Ponte lexical e retenção",
+      "checkpoint": "SCT-V1 · Ponte lexical",
+      "detail": "576 atualizações, 198.890 alvos. Ambos os objetivos atingiram 19/48 em recombinações conhecidas (antes 13/48); ponte manteve 117/336 versus 113/336 direto. Novas palavras: 1/48 em ambos, novas palavras e estruturas 0/48. Candidatos preservados, sem promoção.",
+      "type": "ganho"
+    },
+    {
+      "time": "12:24",
+      "title": "Diagnóstico fatorial de generalização",
+      "checkpoint": "SCT-V1 · Diagnóstico lexical",
+      "detail": "4.000 passagens sem alteração de pesos: diversidade 13/48 em palavras e estruturas conhecidas, 7/48 com novas estruturas; 0/48 em ambos os eixos com vocabulário reservado. Gargalo lexical mais forte.",
+      "type": "limitação"
+    },
+    {
+      "time": "12:21",
+      "title": "Diversidade de combinações",
+      "checkpoint": "SCT-V1 · Diversidade",
+      "detail": "768 atualizações, 247.436 alvos. Diversidade de famílias: 13/48 contra 4/48 em combinações conhecidas e um par factual invertido completo; novas palavras e formas 0/48. Retenção 110/336 contra 116/336 no controle; referência 126/336.",
+      "type": "ganho"
+    },
+    {
+      "time": "12:08",
+      "title": "Diagnóstico: memorização sem transferência",
+      "checkpoint": "SCT-V1 · Sonda de leitura",
+      "detail": "1.728 passagens sem alteração de pesos. Com respostas candidatas analisadas diretamente, escolha normalizada: 133/160 em treino versus 16/32 inéditos, igual à condição sem contexto. Nenhuma evidência de transferência robusta.",
+      "type": "limitação"
+    },
     {
       "time": "11:57",
       "title": "Compreensão contextual: QA × Cloze",
@@ -572,6 +671,26 @@
       "name": "SCT-V1 · QA / Cloze (11h57)",
       "status": "experimentais preservados",
       "detail": "1/32 em leitura (Cloze), nenhum par factual completo, sem promoção."
+    },
+    {
+      "name": "SCT-V1 · Diversidade (12h21)",
+      "status": "experimental preservado",
+      "detail": "13/48 novas combinações de palavras conhecidas; um par completo, retenção 110/336."
+    },
+    {
+      "name": "SCT-V1 · Ponte lexical (12h34)",
+      "status": "experimental preservado",
+      "detail": "4.949.568 parâmetros; 19/48 recombinação conhecida, retenção 117/336; transferência lexical insuficiente."
+    },
+    {
+      "name": "SCT-V1 · Expansão 10,35M (12h49)",
+      "status": "experimental preservado",
+      "detail": "10.352.448 parâmetros. Educação 27/40, retenção 115/336; custo maior e ausência de superioridade geral."
+    },
+    {
+      "name": "SCT-V1 · Expansão congelada (12h56)",
+      "status": "experimental preservado",
+      "detail": "Proteção exata dos parâmetros originais; recombinação 14/48, retenção 114/336. Sem promoção."
     }
   ]
 }
