@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 11h09)",
+  "source": "Relatos experimentais ANT-V4, OHY Technology e SCT-V1 — 23/12/2026 (até 11h57, Brasília) · 12.312 atualizações e 2.337.286 alvos positivos acumulados nesta campanha; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -26,15 +26,19 @@
         {
           "name": "Leitura e interpretação",
           "state": "em treinamento",
-          "checkpoint": "ANT-V4 · leitura supervisionada",
+          "checkpoint": "SCT-V1 · QA × Cloze (11h57)",
           "result": {
-            "correct": 0,
-            "total": 16
+            "correct": 1,
+            "total": 32
           },
-          "note": "Perguntas inéditas de leitura; os braços foram interrompidos."
+          "note": "A única resposta correta foi reconhecer informação ausente; 0/16 pares de inversão completos. Não demonstrou extração de fatos em texto inédito. O controle QA acertou 0/32.",
+          "control": {
+            "correct": 0,
+            "total": 32
+          }
         },
         {
-          "name": "Definições em novas formulações",
+          "name": "Definições e reconhecimento em novas formulações",
           "state": "em validação",
           "checkpoint": "Candidato de diversidade de formulações (10h27)",
           "result": {
@@ -49,21 +53,21 @@
             "correct": 17,
             "total": 40
           },
-          "note": "Nove conceitos explicados. Não demonstra generalização a conceitos desconhecidos; houve perda de seis dos oito acertos em agradecimentos."
+          "note": "Resultado combinado: 27/40, incluindo 12/20 definições; nove conceitos explicados. Não demonstra generalização a conceitos desconhecidos; houve perda de seis dos oito acertos em agradecimentos."
         },
         {
           "name": "Agradecimentos",
-          "state": "regressão",
-          "checkpoint": "Candidato de diversidade de formulações (10h27)",
+          "state": "em validação",
+          "checkpoint": "SCT-V1 · Literatura B (10h49)",
           "result": {
-            "correct": 2,
-            "total": 8
-          },
-          "previous": {
             "correct": 8,
             "total": 8
           },
-          "note": "Retenção nesta habilidade após treino de definições."
+          "previous": {
+            "correct": 2,
+            "total": 8
+          },
+          "note": "Recuperação observada em linhagem posterior com retenção validada; não implica consolidação universal."
         },
         {
           "name": "Coesão, síntese e argumentação",
@@ -123,6 +127,16 @@
             "total": 40
           },
           "note": "Nenhum dos dois candidatos acertou os exemplos completos. Próximo teste: separar identificação da relação causal da recuperação das palavras. Pesos anteriores preservados."
+        },
+        {
+          "name": "Reconhecimento de informação insuficiente",
+          "state": "em treinamento",
+          "checkpoint": "SCT-V1 · Cloze (11h57)",
+          "result": {
+            "correct": 1,
+            "total": 2
+          },
+          "note": "Um dos dois casos de informação ausente na nova bateria de 32. A resposta factual correspondente falhou; resultado pode ser fortuito."
         }
       ]
     },
@@ -318,9 +332,73 @@
         "total": 40
       },
       "note": "Queda de 15 pontos percentuais na avaliação educacional anterior; candidato não promovido."
+    },
+    {
+      "name": "Retenção histórica após fundação linguística",
+      "state": "regressão",
+      "checkpoint": "Fundação intercalada (11h38)",
+      "result": {
+        "correct": 112,
+        "total": 336
+      },
+      "previous": {
+        "correct": 126,
+        "total": 336
+      },
+      "control": {
+        "correct": 122,
+        "total": 336
+      },
+      "note": "Controle em etapas 122/336. Previsão textual melhorou, mas nenhuma resposta factual de leitura inédita foi correta."
+    },
+    {
+      "name": "Retenção com destilação validada",
+      "state": "regressão",
+      "checkpoint": "SCT-V1 · CE + KL (11h48)",
+      "result": {
+        "correct": 114,
+        "total": 336
+      },
+      "previous": {
+        "correct": 122,
+        "total": 336
+      },
+      "control": {
+        "correct": 111,
+        "total": 336
+      },
+      "note": "Professor validado em 219/297 itens de treino; +3 acertos contra CE, sem recuperar o pai nem melhorar leitura."
     }
   ],
   "history": [
+    {
+      "time": "11:57",
+      "title": "Compreensão contextual: QA × Cloze",
+      "checkpoint": "SCT-V1 · Cloze",
+      "detail": "448 atualizações e 99.592 alvos em dois braços; 160 passagens autorais, 80 famílias. 1/32 em resposta livre (informação ausente), controle 0/32; 0/16 inversões completas. Retenção 113/336 versus 104/336 QA e 126/336 pai. Próximo: diagnóstico de representação factual.",
+      "type": "limitação"
+    },
+    {
+      "time": "11:48",
+      "title": "Destilação de retenção",
+      "checkpoint": "SCT-V1 · CE + KL",
+      "detail": "576 atualizações, 316.546 alvos. Retenção 114/336 com KL contra 111/336 CE, ainda abaixo de 122/336 inicial. 0/24 leitura inédita. Ambos preservados como experimentais.",
+      "type": "regressão"
+    },
+    {
+      "time": "11:38",
+      "title": "Fundação linguística cumulativa",
+      "checkpoint": "SCT-V1 · Fundação",
+      "detail": "768 atualizações e 407.478 alvos. Bits/byte 2,4531 → 2,0941 em etapas e 1,9733 intercalado; retenção 126 → 122/112 em 336. 0/24 leitura inédita. Sem novo domínio cognitivo.",
+      "type": "regressão"
+    },
+    {
+      "time": "11:15",
+      "title": "Separação de papéis causais",
+      "checkpoint": "SCT-V1 · Papéis",
+      "detail": "248 atualizações, escolha 34/64 contra 32/64 em dois objetivos; perto do acaso. 0/32 conteúdo factual; nenhum candidato promovido.",
+      "type": "limitação"
+    },
     {
       "time": "11:09",
       "title": "Piloto de causa e consequência",
@@ -479,6 +557,21 @@
       "name": "SCT-V1 · piloto causal (11h09)",
       "status": "não integrado",
       "detail": "0/40 exemplos completos em ambos os braços. Métodos anteriores preservados."
+    },
+    {
+      "name": "SCT-V1 · Fundação em etapas / intercalada (11h38)",
+      "status": "especialistas experimentais preservados",
+      "detail": "4.949.568 parâmetros; previsão textual melhor, retenção regrediu. Sem promoção."
+    },
+    {
+      "name": "SCT-V1 · Retenção CE / KL (11h48)",
+      "status": "experimentais preservados",
+      "detail": "114/336 com KL contra 111/336 controle. Não recuperou a referência."
+    },
+    {
+      "name": "SCT-V1 · QA / Cloze (11h57)",
+      "status": "experimentais preservados",
+      "detail": "1/32 em leitura (Cloze), nenhum par factual completo, sem promoção."
     }
   ]
 }
