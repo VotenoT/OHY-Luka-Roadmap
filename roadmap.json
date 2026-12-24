@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 20h06, Brasília) · 14.709 atualizações e 3.033.341 alvos positivos acumulados nesta campanha; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 20h16, Brasília) · 14.841 atualizações e 3.048.019 alvos positivos acumulados nesta campanha; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -249,6 +249,24 @@
           "checkpoint": null,
           "result": null,
           "note": "Próximos conteúdos propostos, sem teste reportado."
+        },
+        {
+          "name": "SGT-V1 · Mudanças de estado e relações temporais",
+          "state": "em treinamento",
+          "checkpoint": "Causalidade compacta (20h16)",
+          "result": {
+            "correct": 68,
+            "total": 384
+          },
+          "previous": {
+            "correct": 0,
+            "total": 384
+          },
+          "control": {
+            "correct": 61,
+            "total": 384
+          },
+          "note": "Ordem temporal variada: 18/192 conceitos e 50/192 relações térmicas. Zero de 192 pares factuais completos nos dois braços; ambos abaixo da referência de frequência majoritária (144/384). Não demonstra compreensão causal."
         }
       ]
     },
@@ -519,6 +537,13 @@
     }
   ],
   "history": [
+    {
+      "time": "20:16",
+      "title": "Causalidade: variar a ordem temporal",
+      "checkpoint": "SGT-V1 · Causalidade compacta",
+      "detail": "132 atualizações, 14.678 alvos positivos em dois braços. Ordem variada 68/384 contra 61/384 controle e 0/384 referência; zero pares factuais, EOS natural 384/384 em ambos. Retenção 107/336 contra 108/336 controle e 115/336 pai. Rejeitado. Pilotos compactos encerrados; treino ampliado aguarda armazenamento e backups verificados.",
+      "type": "limitação"
+    },
     {
       "time": "20:06",
       "title": "Contraste matemático de resposta inteira",
@@ -895,6 +920,11 @@
       "name": "SGT-V1 · Matemática compacta/contraste (20h06)",
       "status": "não integrado",
       "detail": "Respostas numéricas constantes, nenhum par aritmético; evidências preservadas e pesos não promovidos."
+    },
+    {
+      "name": "SGT-V1 · Causalidade compacta (20h16)",
+      "status": "não integrado",
+      "detail": "Nenhum par factual correto; ambos abaixo da frequência majoritária e com regressão de retenção. Evidências preservadas, sem promoção."
     }
   ]
 }
