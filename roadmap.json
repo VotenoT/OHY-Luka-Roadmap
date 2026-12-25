@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-25",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1 e PRT-V1 — 25/12/2026 (até 02h33, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1, PRT-V1 e WIT-V1 — 25/12/2026 (até 03h44, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
   "subjects": [
     {
       "id": "portugues",
@@ -619,6 +619,13 @@
     }
   ],
   "history": [
+    {
+      "time": "25/12 · 03:44",
+      "title": "WIT-01: pesquisa e incerteza — preparação offline",
+      "checkpoint": "WIT-V1 · infraestrutura e currículo",
+      "detail": "Motor de pesquisa anterior recuperado; controles de consulta, citações, incerteza e memória local. 35/35 novos testes offline aprovados. 288 exemplos preparados: 180 candidatos de treino, 54 DEV e 54 reservados para confirmação de desenvolvimento. Nenhuma atualização neural, inferência ou pesquisa real; síntese, correção factual e generalização ainda não demonstradas. PRT-03 mantém prioridade após liberação segura de armazenamento.",
+      "type": "limitação"
+    },
     {
       "time": "25/12 · 02:33",
       "title": "PRT-03: pré-requisito preparado offline",
