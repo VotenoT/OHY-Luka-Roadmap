@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-25",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1, PRT-V1 e WIT-V1 — 25/12/2026 (até 03h44, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1, PRT-V1, WIT-V1 e SIT-V1 — 25/12/2026 (até 16h03, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
   "subjects": [
     {
       "id": "portugues",
@@ -619,6 +619,13 @@
     }
   ],
   "history": [
+    {
+      "time": "25/12 · 16:03",
+      "title": "SIT-01 e SIT-02: diálogo educacional — preparação offline",
+      "checkpoint": "SIT-V1 · currículo de interação",
+      "detail": "116 diálogos preparados: 72 candidatos de treino e 44 DEV reservados por famílias. SIT-02 contém 40 pares contextuais com alteração de fatos, referentes, assunto e informação ausente; 12/12 testes offline aprovados. Corrigida reserva de geração na janela contextual. Nenhuma inferência ou atualização de pesos; memória e compreensão conversacional ainda não confirmadas. Próximos treinamentos aguardam armazenamento recuperável.",
+      "type": "limitação"
+    },
     {
       "time": "25/12 · 03:44",
       "title": "WIT-01: pesquisa e incerteza — preparação offline",
