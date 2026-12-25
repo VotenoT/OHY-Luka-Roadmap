@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1 e SGT-V1 — 23/12/2026 (até 20h16, Brasília) · 14.841 atualizações e 3.048.019 alvos positivos acumulados nesta campanha; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
+  "updated": "2026-12-24",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1 e NIT-V1 — 24/12/2026 (até 22h08, Brasília) · 15.034 atualizações e 3.071.543 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
   "subjects": [
     {
       "id": "portugues",
@@ -534,9 +534,58 @@
         "total": 48
       },
       "note": "Sonda de desenvolvimento após congelamento, vocabulário conhecido; 35/144 questões versus 34/144 ordenado. 0/144 com vocabulário e forma reservados em ambos. Não comprova generalização."
+    },
+    {
+      "name": "NIT-V1 · Transferência contextual de objetos",
+      "state": "em validação",
+      "checkpoint": "NIT-01 · atenção inicial",
+      "result": {
+        "correct": 11,
+        "total": 48
+      },
+      "previous": {
+        "correct": 2,
+        "total": 48
+      },
+      "note": "Confirmação DEV pós-congelamento; dois pares completos de 24. Objetos reservados do piloto, não necessariamente inéditos no histórico. Retenção 111/336 vs 117/336; sem promoção."
+    },
+    {
+      "name": "NIT-V1 · Novos nomes",
+      "state": "em treinamento",
+      "checkpoint": "NIT-02 · ancoragem",
+      "result": {
+        "correct": 0,
+        "total": 48
+      },
+      "control": {
+        "correct": 0,
+        "total": 48
+      },
+      "note": "Nomes reservados deste piloto. Nenhum par factual completo; ancoragem não resolveu emissão lexical."
     }
   ],
   "history": [
+    {
+      "time": "24/12 · 22:08",
+      "title": "NIT-02: ancoragem de representações",
+      "checkpoint": "NIT-02 · candidatos rejeitados",
+      "detail": "96 atualizações comparáveis e 12.306 alvos; mais 1 atualização interrompida (122 alvos). DEV 21/192 em ambos, contra 20/192 do especialista inicial. Zero pares completos, 0/48 nomes reservados; retenção 105/336 com ancoragem, 100/336 controle, 111/336 referência. Nenhuma promoção.",
+      "type": "regressão"
+    },
+    {
+      "time": "24/12 · 22:02",
+      "title": "NIT-01: confirmação após congelamento",
+      "checkpoint": "NIT-01 · atenção inicial",
+      "detail": "17/192 versus 4/192 Ponte; 2/96 pares completos contra zero. Objetos reservados 11/48 contra 2/48; nomes reservados estritos 0/50 em ambos. Confirmação de desenvolvimento, não bateria cega. Especialista compacto preservado, retenção inferior à Ponte.",
+      "type": "ganho"
+    },
+    {
+      "time": "24/12 · 21:59",
+      "title": "NIT-01: atenção inicial versus final",
+      "checkpoint": "Ponte 4,95M",
+      "detail": "96 atualizações, 11.096 alvos positivos. Mesma agenda, 923.328 parâmetros treináveis por braço: inicial 34/192 e seis pares, final 24/192 e um par, Ponte 16/192 e um par; retenção inicial/final 111/336 vs 117/336 Ponte. EOS natural 192/192. Sem promoção.",
+      "type": "ganho"
+    },
     {
       "time": "20:16",
       "title": "Causalidade: variar a ordem temporal",
@@ -925,6 +974,16 @@
       "name": "SGT-V1 · Causalidade compacta (20h16)",
       "status": "não integrado",
       "detail": "Nenhum par factual correto; ambos abaixo da frequência majoritária e com regressão de retenção. Evidências preservadas, sem promoção."
+    },
+    {
+      "name": "NIT-01 · atenção inicial",
+      "status": "especialista preservado",
+      "detail": "Confirmação de desenvolvimento 17/192 vs 4/192 Ponte, transferência de objetos 11/48 vs 2/48; retenção 111/336 vs117. Não integrado."
+    },
+    {
+      "name": "NIT-02 · ancoragem de representações",
+      "status": "não integrado",
+      "detail": "21/192 em ambos os braços, zero pares completos; regressão de retenção, evidências preservadas."
     }
   ]
 }
