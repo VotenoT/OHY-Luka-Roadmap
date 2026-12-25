@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-24",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1 e NIT-V1 — 24/12/2026 (até 22h22, Brasília) · 15.130 atualizações e 3.083.821 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
+  "updated": "2026-12-25",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1 e PRT-V1 — 25/12/2026 (até 02h33, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
   "subjects": [
     {
       "id": "portugues",
@@ -580,9 +580,73 @@
         "total": 96
       },
       "note": "Pares factuais completos em geração livre. Respostas isoladas 16/192 vs 15/192 controle e referência; retenção caiu de 111 para 105/336. Nomes reservados 0/48. Sem promoção."
+    },
+    {
+      "name": "PRT-V1 · Composição de procedimentos",
+      "state": "em treinamento",
+      "checkpoint": "PRT-01 · direto × decomposição",
+      "result": {
+        "correct": 18,
+        "total": 36
+      },
+      "control": {
+        "correct": 18,
+        "total": 36
+      },
+      "previous": {
+        "correct": 0,
+        "total": 36
+      },
+      "note": "Ambos responderam Sim a todas as 36 questões DEV balanceadas; 0/18 pares factuais e 0/9 quartetos completos. Retenção 84/336 e 91/336 contra 111/336 do pai. Acertos de frequência, não domínio de procedimento."
+    },
+    {
+      "name": "PRT-V1 · Operações elementares e polaridade",
+      "state": "em treinamento",
+      "checkpoint": "PRT-02 · polaridade alternada",
+      "result": {
+        "correct": 16,
+        "total": 96
+      },
+      "control": {
+        "correct": 15,
+        "total": 96
+      },
+      "previous": {
+        "correct": 0,
+        "total": 96
+      },
+      "note": "Ambos 0/48 pares factuais e 0/24 quartetos completos. EOS natural em todas as respostas, mas conteúdo frequentemente inválido; retenção 93/336 versus 94/336 controle e 111/336 referência. Nenhum aprendizado de operação demonstrado."
     }
   ],
   "history": [
+    {
+      "time": "25/12 · 02:33",
+      "title": "PRT-03: pré-requisito preparado offline",
+      "checkpoint": "PRT-V1 · leitura explícita de estados",
+      "detail": "192 exemplos de treino em 32 famílias e dois conjuntos reservados de 48. Separar leitura literal do estado de preservação e inversão, antes de exigir respostas binárias. Nenhum treino ou inferência realizado; nova execução aguarda hipóteses informativas e armazenamento recuperável.",
+      "type": "limitação"
+    },
+    {
+      "time": "25/12 · 02:33",
+      "title": "PRT-02: polaridade e operações elementares",
+      "checkpoint": "PRT-02 · candidatos rejeitados",
+      "detail": "128 atualizações, 10.020 alvos positivos. Polaridade alternada 16/96, fixa 15/96 e referência 0/96. Ambos zero pares completos em 48 e zero quartetos em 24; retenção 93/336 e 94/336 contra 111/336. EOS natural 96/96. Nenhum domínio unitário confirmado.",
+      "type": "regressão"
+    },
+    {
+      "time": "25/12 · 02:28",
+      "title": "Diagnóstico da composição procedural",
+      "checkpoint": "PRT-01 · sonda sem treino",
+      "detail": "Com resposta candidata completa fornecida para análise de probabilidade, os dois métodos preferiram a resposta correta nos dois casos de 4/18 pares com formulações familiares. Nas formulações reservadas, preferiram Sim em todas as 36. Diagnóstico condicional, não geração livre; nenhuma atualização neural.",
+      "type": "limitação"
+    },
+    {
+      "time": "25/12 · 02:26",
+      "title": "PRT-01: treino direto × decomposição",
+      "checkpoint": "PRT-01 · candidatos rejeitados",
+      "detail": "128 atualizações, 10.364 alvos. Ambos 18/36 na validação de desenvolvimento, contra 0/36 da referência; responderam Sim a todas as questões, 0/18 pares factuais. Retenção 84/336 e 91/336 vs 111/336 referência. EOS natural em todas; nenhuma promoção.",
+      "type": "regressão"
+    },
     {
       "time": "24/12 · 22:22",
       "title": "Aprendizagem episódica: próximo piloto preparado",
@@ -1028,6 +1092,16 @@
       "name": "NIT-03 · consistência contextual",
       "status": "não integrado",
       "detail": "16/192 respostas isoladas, zero pares completos, retenção 105/336. Evidências preservadas; NIT-01 e referências históricas intactas."
+    },
+    {
+      "name": "PRT-01 · direto e decomposição",
+      "status": "não integrado",
+      "detail": "18/36 coincidentes por resposta constante; zero pares factuais e regressão de retenção. Referência preservada."
+    },
+    {
+      "name": "PRT-02 · polaridade fixa e alternada",
+      "status": "não integrado",
+      "detail": "16/96 no melhor braço; zero pares e quartetos completos, regressão de retenção. Evidências preservadas."
     }
   ]
 }
