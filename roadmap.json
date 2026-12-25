@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-24",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1 e NIT-V1 — 24/12/2026 (até 22h08, Brasília) · 15.034 atualizações e 3.071.543 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático; IQF não mensurado.",
+  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1 e NIT-V1 — 24/12/2026 (até 22h22, Brasília) · 15.130 atualizações e 3.083.821 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
   "subjects": [
     {
       "id": "portugues",
@@ -562,9 +562,48 @@
         "total": 48
       },
       "note": "Nomes reservados deste piloto. Nenhum par factual completo; ancoragem não resolveu emissão lexical."
+    },
+    {
+      "name": "NIT-V1 · Resistência a informações concorrentes",
+      "state": "regressão",
+      "checkpoint": "NIT-03 · consistência contextual",
+      "result": {
+        "correct": 0,
+        "total": 96
+      },
+      "previous": {
+        "correct": 1,
+        "total": 96
+      },
+      "control": {
+        "correct": 0,
+        "total": 96
+      },
+      "note": "Pares factuais completos em geração livre. Respostas isoladas 16/192 vs 15/192 controle e referência; retenção caiu de 111 para 105/336. Nomes reservados 0/48. Sem promoção."
     }
   ],
   "history": [
+    {
+      "time": "24/12 · 22:22",
+      "title": "Aprendizagem episódica: próximo piloto preparado",
+      "checkpoint": "NIT-V1 · Preparação",
+      "detail": "2.048 exemplos por método em dois estágios, com mapeamentos fixos versus remapeamento aleatório balanceado; 128 perguntas de transferência natural e conjuntos reservados. Agenda de 256 atualizações por braço na primeira etapa, orçamento idêntico. Verificação offline: 10/10 arquivos reproduzidos. Zero atualizações nesta etapa; execução aguarda armazenamento e backups verificados.",
+      "type": "limitação"
+    },
+    {
+      "time": "24/12 · 22:16",
+      "title": "NIT-03: consistência contextual",
+      "checkpoint": "NIT-03 · candidatos rejeitados",
+      "detail": "96 atualizações e 12.278 alvos positivos. Geração livre: 16/192 com regularização de consistência, 15/192 controle e 15/192 referência. Zero pares completos nos dois braços (referência 1/96); retenção 105/336 vs 106/336 controle e 111/336 referência. Nenhum nome reservado foi reproduzido corretamente (0/48). Sem promoção.",
+      "type": "regressão"
+    },
+    {
+      "time": "24/12 · 22:11",
+      "title": "Diagnóstico de informação concorrente",
+      "checkpoint": "NIT-01 · diagnóstico sem treino",
+      "detail": "Preferência pela resposta correta inteira em 4/96 pares com duas informações concorrentes, versus 44/96 ao retirar apenas a informação distratora no diagnóstico. Comparação de probabilidades condicionadas aos candidatos, não geração livre ou incremento de inteligência. Nenhuma atualização neural.",
+      "type": "limitação"
+    },
     {
       "time": "24/12 · 22:08",
       "title": "NIT-02: ancoragem de representações",
@@ -984,6 +1023,11 @@
       "name": "NIT-02 · ancoragem de representações",
       "status": "não integrado",
       "detail": "21/192 em ambos os braços, zero pares completos; regressão de retenção, evidências preservadas."
+    },
+    {
+      "name": "NIT-03 · consistência contextual",
+      "status": "não integrado",
+      "detail": "16/192 respostas isoladas, zero pares completos, retenção 105/336. Evidências preservadas; NIT-01 e referências históricas intactas."
     }
   ]
 }
