@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-27",
-  "source": "Relatos experimentais até 27/12/2026, 15h00 (Brasília) · NCI-V4: 420 atualizações reais, 53.114 alvos processados (47.242 positivos, 5.872 negativos); 412 passos comprometidos. Histórico anterior preservado. Nenhuma promoção; IQF não mensurado. Avaliação independente pendente.",
+  "source": "Relatos experimentais até 27/12/2026, 20h30 (Brasília) · NCI-V4/SLA-V1: 817 atualizações reais e 216.837 alvos processados; 803 passos comprometidos e 213.623 alvos correspondentes. Nenhuma promoção ou ganho conversacional agregado comprovado; IQF não mensurado. Avaliação independente reservada.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,20 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "SLA-V1 · Conversação social em novas formulações",
+      "state": "regressão",
+      "checkpoint": "Trajetória cumulativa · C13",
+      "result": {
+        "correct": 6,
+        "total": 24
+      },
+      "previous": {
+        "correct": 9,
+        "total": 24
+      },
+      "note": "Confirmação de desenvolvimento criada separadamente após congelamento; 0/4 pares contextuais completos em ambos, sem avaliação cega. Prosa reservada melhorou 3,4% em bits por byte, mas conhecimento linguístico não se traduziu em melhores respostas."
+    },
     {
       "name": "Conversação social espontânea · nova confirmação DEV",
       "state": "em validação",
@@ -647,6 +661,20 @@
     }
   ],
   "history": [
+    {
+      "time": "27/12 · 20:30",
+      "title": "SLA-V1: proteção neural da retenção de EOS preparada",
+      "checkpoint": "Candidato cumulativo · controle × KL de EOS",
+      "detail": "Diagnóstico congelado: após “Até mais!”, probabilidade de EOS caiu de 99,97% no C13 para 24,58% no candidato recente. Objetivo auxiliar restrito aos finais de 240 exemplos de replay admitidos, CE mantida. Dois braços preparados, 32 passos e 19.991 alvos por braço; 6 verificações de integração e sondagens sintéticas aprovadas, sem atualizações reais nesta etapa. Treino aguarda reserva segura de armazenamento.",
+      "type": "limitação"
+    },
+    {
+      "time": "27/12 · 20:18",
+      "title": "SLA-V1: aprendizagem linguística e interferência conversacional",
+      "checkpoint": "C13 · trajetória cumulativa e consolidação",
+      "detail": "Total da campanha: 817 atualizações reais e 216.837 alvos. Prosa cumulativa: 2,7295 → 2,6372 bits/byte em prosa DEV reservada; porém diálogo social novo caiu de 9/24 para 6/24. Zero pares contextuais completos em 4 na nova bateria. Contraste semântico e ajuste lexical não demonstraram ganho agregado. Consolidação sofreu regressão de despedida; parada e preservação sem promoção.",
+      "type": "regressão"
+    },
     {
       "time": "27/12 · 15:00",
       "title": "NCI-V4: oito pilotos neurais controlados",
@@ -1034,6 +1062,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "SLA-V1 · Candidato de fundamento linguístico cumulativo",
+      "status": "experimental preservado",
+      "detail": "119 passos comprometidos de 120 tentativas; melhor perda em prosa reservada, porém regressão conversacional nova. Pesos, otimizador e RNG recuperados byte a byte; não integrado."
+    },
     {
       "name": "NCI-V4 · C13 seletivo",
       "status": "experimental preservado",
