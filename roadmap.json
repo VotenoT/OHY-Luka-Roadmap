@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-25",
-  "source": "Relatos experimentais ANT-V4, OHY Technology, SCT-V1, SGT-V1, NIT-V1, PRT-V1, WIT-V1 e SIT-V1 — 25/12/2026 (até 16h03, Brasília) · 15.386 atualizações e 3.104.205 alvos positivos acumulados; inclui 1 atualização interrompida e descartada; 3.306 alvos negativos adicionais no contraste matemático. IQF não mensurado. Novos treinamentos aguardam armazenamento recuperável.",
+  "updated": "2026-12-27",
+  "source": "Relatos experimentais até 27/12/2026, 15h00 (Brasília) · NCI-V4: 420 atualizações reais, 53.114 alvos processados (47.242 positivos, 5.872 negativos); 412 passos comprometidos. Histórico anterior preservado. Nenhuma promoção; IQF não mensurado. Avaliação independente pendente.",
   "subjects": [
     {
       "id": "portugues",
@@ -318,6 +318,34 @@
   ],
   "crossSkills": [
     {
+      "name": "Conversação social espontânea · nova confirmação DEV",
+      "state": "em validação",
+      "checkpoint": "NCI-V4 · C13 seletivo",
+      "result": {
+        "correct": 8,
+        "total": 24
+      },
+      "previous": {
+        "correct": 8,
+        "total": 24
+      },
+      "note": "Quatro modelos congelados, mesma nova bateria de desenvolvimento; não é avaliação independente. Resposta mais natural pontual, sem aumento de acertos."
+    },
+    {
+      "name": "Recuperação contextual em fatos invertidos",
+      "state": "em treinamento",
+      "checkpoint": "NCI-V4 · C13 seletivo",
+      "result": {
+        "correct": 0,
+        "total": 8
+      },
+      "previous": {
+        "correct": 0,
+        "total": 8
+      },
+      "note": "Pares completos, não respostas isoladas. Nenhum ganho demonstrado."
+    },
+    {
       "name": "Reconhecimento de conceitos",
       "state": "em validação",
       "checkpoint": "Candidato de conceitos fundamentais (10h11)",
@@ -619,6 +647,20 @@
     }
   ],
   "history": [
+    {
+      "time": "27/12 · 15:00",
+      "title": "NCI-V4: oito pilotos neurais controlados",
+      "checkpoint": "C13 e CE-512 · cópias experimentais",
+      "detail": "420 atualizações reais; 53.114 alvos processados. C13 seletivo preservou 9/24 acertos sociais no desenvolvimento, com saudação neural mais natural. Nova confirmação de desenvolvimento: 8/24 sociais em quatro referências, 0/8 pares contextuais, 40/40 encerramentos naturais. Sem ganho agregado comprovado; P8 com taxa maior regrediu. Avaliação independente pendente; produção preservada.",
+      "type": "limitação"
+    },
+    {
+      "time": "27/12 · 12:00",
+      "title": "NCI-V3: diagnóstico e preparação de conversação",
+      "checkpoint": "CE-512 congelado",
+      "detail": "462 gerações reais avaliadas com pesos congelados e 19.368 atualizações em modelos sintéticos de pesquisa; zero atualização de pesos reais nessa campanha. Executor e currículo preparados, sem ganho cognitivo demonstrado.",
+      "type": "limitação"
+    },
     {
       "time": "25/12 · 16:03",
       "title": "SIT-01 e SIT-02: diálogo educacional — preparação offline",
@@ -992,6 +1034,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "NCI-V4 · C13 seletivo",
+      "status": "experimental preservado",
+      "detail": "9/24 sociais no desenvolvimento conhecido; 8/24 na confirmação nova. Saudações mais naturais pontuais; sem ganho de compreensão contextual; não promovido."
+    },
     {
       "name": "Fresh160",
       "status": "especialista preservado",
