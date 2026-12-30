@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-30",
-  "source": "Resultados experimentais até 30/12/2026, 15h19 (Brasília). PCLG-V1: correção da inicialização confirmada em três sementes; diversidade textual melhorou a forma da geração, sem ganho semântico comprovado. Etapa 4d: 2.560 atualizações e 415.400 exposições a alvos; nenhum candidato promovido, LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
+  "source": "Resultados experimentais até 30/12/2026, 15h38 (Brasília). PCLG-V1: inicialização corrigida em três sementes; diversidade melhora forma, não compreensão. Etapa 4e: 384 atualizações e 17.944 exposições a alvos; nenhum candidato homologado, LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,24 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "PCLG-V1 · Supervisão e compreensão conversacional",
+      "state": "regressão",
+      "checkpoint": "Etapa 4e · controle × balanceamento",
+      "result": {
+        "correct": 0,
+        "total": 120
+      },
+      "previous": {
+        "correct": 0,
+        "total": 120
+      },
+      "control": {
+        "correct": 0,
+        "total": 120
+      },
+      "note": "Avaliação independente por modelo. Naturalidade formal não equivale à compreensão. Nenhuma conversa completa em 60 casos; ambos rejeitados."
+    },
     {
       "name": "PCLG-V1 · Diversidade textual e naturalidade formal",
       "state": "em validação",
@@ -693,6 +711,13 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 15:38",
+      "title": "PCLG-V1: balanceamento de supervisão não resolveu compreensão",
+      "checkpoint": "Etapa 4e · controle × balanceamento",
+      "detail": "384 atualizações reais, 17.944 exposições a alvos. Naturalidade formal 77/120 no controle, 34/120 no balanceado e 52/120 no pai; controle repetiu mesma saída em 54/120. Ambos 0/120 compreensão e 0/60 conversas completas em avaliação independente. Sem promoção.",
+      "type": "limitação"
+    },
     {
       "time": "30/12 · 15:19",
       "title": "PCLG-V1: diversidade melhora a forma, não a compreensão",
@@ -1122,6 +1147,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "PCLG-V1 · 4e alocação de supervisão",
+      "status": "não integrado",
+      "detail": "Dois candidatos com orçamento e entradas idênticos, somente máscaras distintas. Regressões de geração e ausência de compreensão; backup verificado."
+    },
     {
       "name": "PCLG-V1 · 4d diversidade e reexposição",
       "status": "não integrado",
