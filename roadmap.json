@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-30",
-  "source": "Resultados experimentais até 30/12/2026, 15h52 (Brasília). PCLG-V1: inicialização corrigida em três sementes; diversidade melhora forma, não compreensão. Etapa 4f: 384 atualizações, 17.944 alvos primários e 15.640 auxiliares, antecipação de dois tokens sem ganho. Nenhum candidato homologado; LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
+  "source": "Resultados experimentais até 30/12/2026, 16h18 (Brasília). Etapa 4g: 1.269 atualizações reais, 89.826 exposições a alvos; 25.504 ocorrências únicas por braço, inicialização corrigida reduz repetição mas não demonstra compreensão. Nenhum candidato homologado; LF34 preservada. Foco: dados humanos ricos, arquitetura atual, OHY-1 B+ como meta.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,24 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "PCLG-V1 · Fundação linguística e conversa",
+      "state": "em estudo",
+      "checkpoint": "Etapa 4g · NTP, três linhagens",
+      "result": {
+        "correct": 0,
+        "total": 60
+      },
+      "previous": {
+        "correct": 0,
+        "total": 60
+      },
+      "control": {
+        "correct": 0,
+        "total": 60
+      },
+      "note": "Conversas completas independentes: 0/60 em todos os cinco modelos. Corrigida 10/120 naturalidade contextual vs original aleatória treinada 2/120, nenhuma compreensão comprovada. A amostra não testa o teto da arquitetura."
+    },
     {
       "name": "PCLG-V1 · Antecipação e geração autoregressiva",
       "state": "regressão",
@@ -729,6 +747,13 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 16:18",
+      "title": "PCLG-V1: piloto de dados e inicialização encerrado",
+      "checkpoint": "Etapa 4g · 1M, BPE1024",
+      "detail": "1.269 atualizações neurais, 89.826 alvos em três braços; 25.504 ocorrências únicas por braço. 600 gerações de avaliação independente, todos 0/60 conversas completas. Parada prevista; LF34 intacta e backup privado SHA verificado. Próxima prioridade: pré-treinamento com dados humanos diversificados em doses crescentes, sem novos mecanismos.",
+      "type": "limitação"
+    },
     {
       "time": "30/12 · 15:52",
       "title": "PCLG-V1: antecipação de dois tokens reprovada",
@@ -1172,6 +1197,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "PCLG-V1 · 4g fundação linguística",
+      "status": "não integrado",
+      "detail": "Três candidatos com agenda idêntica, inicializações original/corrigida e recuperação LF34. Nenhum homologado. Backup privado e recibo agregado verificados."
+    },
     {
       "name": "PCLG-V1 · 4f visão de dois tokens",
       "status": "não integrado",
