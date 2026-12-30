@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-30",
-  "source": "Resultados experimentais até 30/12/2026, 16h18 (Brasília). Etapa 4g: 1.269 atualizações reais, 89.826 exposições a alvos; 25.504 ocorrências únicas por braço, inicialização corrigida reduz repetição mas não demonstra compreensão. Nenhum candidato homologado; LF34 preservada. Foco: dados humanos ricos, arquitetura atual, OHY-1 B+ como meta.",
+  "source": "Resultados experimentais até 30/12/2026, 16h55 (Brasília). Etapa 4h: 1.648 atualizações reais, 250.051 alvos humanos distintos por braço; 500.102 exposições totais. Inicialização corrigida: 2,499 vs 3,026 bits/byte; repetição 53,9% em ambos, nenhum ganho conversacional comprovado. LF34 e produção preservadas. Foco: dados humanos ricos, progressão cumulativa seletiva e OHY-1 B+ como meta.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,13 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "PCLG-V1 · Fundação de linguagem em textos humanos",
+      "state": "em estudo",
+      "checkpoint": "Etapa 4h · 250k, BPE1024",
+      "result": null,
+      "note": "1.006.592 parâmetros. Perda DEV 2,499 bits/byte com inicialização corrigida, 3,026 no controle e 1,834 na LF34 congelada. 0/96 prefixos de quatro tokens em ambos; repetição 53,9%. Não é avaliação de compreensão, nem prova de limite da arquitetura."
+    },
     {
       "name": "PCLG-V1 · Fundação linguística e conversa",
       "state": "em estudo",
@@ -747,6 +754,13 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 16:55",
+      "title": "Primeira dose de textos humanos concluída",
+      "checkpoint": "PCLG-V1 · 4h · 250k",
+      "detail": "1.648 atualizações reais nos dois braços, 250.051 posições distintas cada. Corrigida 2,499 vs original 3,026 bits/byte em DEV; repetição persistente e nenhum ganho conversacional demonstrado. Backup privado SHA-256 verificado. Próxima hipótese: mais dados e distribuição equilibrada, mantendo arquitetura.",
+      "type": "limitação"
+    },
     {
       "time": "30/12 · 16:18",
       "title": "PCLG-V1: piloto de dados e inicialização encerrado",
@@ -1197,6 +1211,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "PCLG-V1 · 4h dose 250k",
+      "status": "experimentais preservados",
+      "detail": "Dois modelos próprios iniciados do zero, resultados de previsão melhores com inicialização corrigida. Sem promoção. Backup privado SHA-256 verificado; LF34 permanece âncora provisória."
+    },
     {
       "name": "PCLG-V1 · 4g fundação linguística",
       "status": "não integrado",
