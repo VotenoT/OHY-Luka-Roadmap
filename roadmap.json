@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
-  "source": "Relatos experimentais até 27/12/2026, 20h30 (Brasília) · NCI-V4/SLA-V1: 817 atualizações reais e 216.837 alvos processados; 803 passos comprometidos e 213.623 alvos correspondentes. Nenhuma promoção ou ganho conversacional agregado comprovado; IQF não mensurado. Avaliação independente reservada.",
+  "updated": "2026-12-30",
+  "source": "Resultados experimentais até 30/12/2026, 15h09 (Brasília). PCLG-V1: correção da inicialização confirmada em três sementes; quatro candidatos de fundação comparados, 4.096 atualizações e 274.812 exposições a alvos. Nenhum promovido; LF34 permanece referência provisória. Métricas de desenvolvimento e avaliação independente são distintas; OHY-1 B+ é meta, não classificação obtida.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,20 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "Geração conversacional · nova fundação independente",
+      "state": "regressão",
+      "checkpoint": "PCLG-V1 · inicialização corrigida",
+      "result": {
+        "correct": 0,
+        "total": 60
+      },
+      "previous": {
+        "correct": 1,
+        "total": 60
+      },
+      "note": "Critério estrito de caso completo na bateria independente; comparação com LF34. Inicialização acelera aquisição controlada, mas não demonstrou inteligência conversacional."
+    },
     {
       "name": "SLA-V1 · Conversação social em novas formulações",
       "state": "regressão",
@@ -661,6 +675,27 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 15:09",
+      "title": "PCLG-V1: inicialização corrigida, fundação ainda insuficiente",
+      "checkpoint": "Nova fundação ~1M · LF34 preservada",
+      "detail": "Em três sementes, cópia indevida do token atual 929/930 → 0/930. Aquisição após 64 updates por semente 60/96 → 94/96. Quatro braços de fundação: 4.096 atualizações e 274.812 exposições a alvos; nenhum acertou integralmente 60 casos independentes (LF34: 1/60); repetição regrediu no novo modelo corrigido. Sem promoção.",
+      "type": "limitação"
+    },
+    {
+      "time": "30/12 · 14:20",
+      "title": "PCLG-V1: processo cumulativo e integridade",
+      "checkpoint": "LF34 · âncora provisória",
+      "detail": "16/16 testes técnicos aprovados; recuperação de interrupção, isolamento AdamW e validação de dados. Etapa de correção do fluxo não representa ganho cognitivo. Checkpoints preservados e sem promoção.",
+      "type": "ganho"
+    },
+    {
+      "time": "29/12 · 06:23",
+      "title": "LF-V1: fundação linguística versus conversação",
+      "checkpoint": "LF28 · LF34 · LF43",
+      "detail": "217.472 atualizações reais; 91.565.089 alvos incluindo reexposições e controles. Recuperação contextual com histórico fornecido 11/144 → 75/144; fatos inéditos 0/24 → 4/24; conversação social regrediu em candidato posterior. Competências ainda distribuídas.",
+      "type": "limitação"
+    },
     {
       "time": "27/12 · 20:30",
       "title": "SLA-V1: proteção neural da retenção de EOS preparada",
@@ -1062,6 +1097,16 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "LF34 · fundação linguística",
+      "status": "experimental preservado",
+      "detail": "Âncora provisória, sem promoção; 1/60 casos completos em avaliação independente recente. Especialistas históricos preservados."
+    },
+    {
+      "name": "PCLG-V1 · fundação corrigida ~1M",
+      "status": "experimental preservado",
+      "detail": "Escala de embeddings/posições corrigida em redes novas. Aquisição mais rápida em experimento controlado, sem ganho conversacional comprovado. Mantido para investigar diversidade textual."
+    },
     {
       "name": "SLA-V1 · Candidato de fundamento linguístico cumulativo",
       "status": "experimental preservado",
