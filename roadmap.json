@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-30",
-  "source": "Resultados experimentais até 30/12/2026, 15h38 (Brasília). PCLG-V1: inicialização corrigida em três sementes; diversidade melhora forma, não compreensão. Etapa 4e: 384 atualizações e 17.944 exposições a alvos; nenhum candidato homologado, LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
+  "source": "Resultados experimentais até 30/12/2026, 15h52 (Brasília). PCLG-V1: inicialização corrigida em três sementes; diversidade melhora forma, não compreensão. Etapa 4f: 384 atualizações, 17.944 alvos primários e 15.640 auxiliares, antecipação de dois tokens sem ganho. Nenhum candidato homologado; LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,24 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "PCLG-V1 · Antecipação e geração autoregressiva",
+      "state": "regressão",
+      "checkpoint": "Etapa 4f · NTP-aux × MTP-aux",
+      "result": {
+        "correct": 0,
+        "total": 120
+      },
+      "previous": {
+        "correct": 1,
+        "total": 120
+      },
+      "control": {
+        "correct": 1,
+        "total": 120
+      },
+      "note": "Turnos estritos independentes, MTP 0/120 e controle/pai 1/120. Todos 0/60 conversas completas. Sem ganho de entendimento; auxiliares descartados na inferência."
+    },
     {
       "name": "PCLG-V1 · Supervisão e compreensão conversacional",
       "state": "regressão",
@@ -711,6 +729,13 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 15:52",
+      "title": "PCLG-V1: antecipação de dois tokens reprovada",
+      "checkpoint": "Etapa 4f · NTP-aux × MTP-aux",
+      "detail": "384 atualizações nativas, 17.944 alvos primários e 15.640 auxiliares. DEV prefixo ≥2 12/226 controle vs 11/226 MTP; 480 gerações independentes com quatro modelos. Nenhum completou uma das 60 conversas. LF34 preservada; backup privado SHA verificado. Próxima investigação: fontes humanas contemporâneas e currículo diversificado em escala maior.",
+      "type": "limitação"
+    },
     {
       "time": "30/12 · 15:38",
       "title": "PCLG-V1: balanceamento de supervisão não resolveu compreensão",
@@ -1147,6 +1172,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "PCLG-V1 · 4f visão de dois tokens",
+      "status": "não integrado",
+      "detail": "Dois braços pareados com cabeça auxiliar apenas durante treino. Sem superioridade sobre controle, sem ganho cognitivo comprovado. Backup privado verificado."
+    },
     {
       "name": "PCLG-V1 · 4e alocação de supervisão",
       "status": "não integrado",
