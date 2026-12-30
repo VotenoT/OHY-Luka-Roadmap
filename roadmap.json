@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-30",
-  "source": "Resultados experimentais até 30/12/2026, 15h09 (Brasília). PCLG-V1: correção da inicialização confirmada em três sementes; quatro candidatos de fundação comparados, 4.096 atualizações e 274.812 exposições a alvos. Nenhum promovido; LF34 permanece referência provisória. Métricas de desenvolvimento e avaliação independente são distintas; OHY-1 B+ é meta, não classificação obtida.",
+  "source": "Resultados experimentais até 30/12/2026, 15h19 (Brasília). PCLG-V1: correção da inicialização confirmada em três sementes; diversidade textual melhorou a forma da geração, sem ganho semântico comprovado. Etapa 4d: 2.560 atualizações e 415.400 exposições a alvos; nenhum candidato promovido, LF34 preservada. OHY-1 B+ é meta, não classificação obtida.",
   "subjects": [
     {
       "id": "portugues",
@@ -317,6 +317,24 @@
     }
   ],
   "crossSkills": [
+    {
+      "name": "PCLG-V1 · Diversidade textual e naturalidade formal",
+      "state": "em validação",
+      "checkpoint": "Etapa 4d · 1M diversidade",
+      "result": {
+        "correct": 41,
+        "total": 120
+      },
+      "previous": {
+        "correct": 1,
+        "total": 120
+      },
+      "control": {
+        "correct": 32,
+        "total": 120
+      },
+      "note": "Forma linguística avaliada em 120 turnos independentes por modelo. Não indica adequação semântica: 0/120 respostas semanticamente corretas, 0/60 conversas completas. LF34 preservada."
+    },
     {
       "name": "Geração conversacional · nova fundação independente",
       "state": "regressão",
@@ -675,6 +693,13 @@
     }
   ],
   "history": [
+    {
+      "time": "30/12 · 15:19",
+      "title": "PCLG-V1: diversidade melhora a forma, não a compreensão",
+      "checkpoint": "Fundação corrigida 1M · diversidade × reexposição",
+      "detail": "2.560 atualizações e 415.400 alvos. Em 480 gerações independentes, naturalidade formal 1/120 → 41/120 e loops extremos 35/120 → 1/120. Compreensão 0/120 e conversas completas 0/60. NLL de texto contínuo 5,335 → 4,768 contra 6,278 com reexposição. Nenhuma promoção.",
+      "type": "limitação"
+    },
     {
       "time": "30/12 · 15:09",
       "title": "PCLG-V1: inicialização corrigida, fundação ainda insuficiente",
@@ -1097,6 +1122,11 @@
     }
   ],
   "checkpoints": [
+    {
+      "name": "PCLG-V1 · 4d diversidade e reexposição",
+      "status": "não integrado",
+      "detail": "Dois candidatos de 1M, orçamento idêntico. Naturalidade 41/120 vs 32/120, sem compreensão comprovada. Checkpoints experimentais e backups SHA-256 preservados."
+    },
     {
       "name": "LF34 · fundação linguística",
       "status": "experimental preservado",
